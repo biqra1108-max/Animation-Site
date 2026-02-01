@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socially - Make New Friends</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* --- Navbar --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #333;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: #d63384; /* Socially Pink */
+            margin-right: 5px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+            cursor: pointer;
+            color: #555;
+            transition: 0.3s;
+        }
+
+        nav ul li:hover { color: #d63384; }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .login-btn {
+            text-decoration: none;
+            color: #333;
+            margin-right: 20px;
+        }
+
+        .download-btn {
+            background: linear-gradient(90deg, #ed4b82, #f06a9e);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(237, 75, 130, 0.3);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 8%;
+            height: calc(100vh - 80px);
+            position: relative;
+        }
+
+        .hero-text {
+            max-width: 500px;
+            z-index: 2;
+        }
+
+        .hero-text h1 {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            animation: slideLeft 1s ease-out forwards;
+        }
+
+        .hero-text p {
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            opacity: 0;
+            animation: fadeIn 1s ease-out 0.5s forwards;
+        }
+
+        .join-btn {
+            background: linear-gradient(90deg, #ed4b82, #f06a9e);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            opacity: 0;
+            animation: fadeIn 1s ease-out 0.8s forwards;
+        }
+
+        /* --- Image & Shapes --- */
+        .hero-image {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-image img {
+            width: 500px;
+            display: block;
+            position: relative;
+            z-index: 3;
+            animation: slideUp 1.2s ease-out forwards;
+        }
+
+        .bg-shape {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 700px;
+            height: 700px;
+            background-color: #fceef3;
+            border-radius: 50%;
+            z-index: 1;
+            /* Creating the 'S' or abstract shape effect */
+            clip-path: ellipse(77% 61% at 50% 50%);
+            opacity: 0;
+            animation: scaleIn 1.5s ease-out forwards;
+        }
+/* --- Animations --- */
+        @keyframes slideLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(100px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        @keyframes scaleIn {
+            from { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+            to { opacity: 0.6; transform: translate(-50%, -50%) scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo"><span>●</span> Socially</div>
+        <ul>
+            <li>Features</li>
+            <li>How it works</li>
+            <li>Privacy</li>
+        </ul>
+        <div class="nav-right">
+            <a href="#" class="login-btn">Log in</a>
+            <button class="download-btn">Download App</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Make <br> New Friends.</h1>
+            <p>Socially is a new social media platform to make new friends online in the world. Now let's explore all its amazing features.</p>
+            <button class="join-btn">Join Now</button>
+        </div>
+
+        <div class="hero-image">
+            <div class="slit-in-vertical"></div>
+            <div class="bg-shape"></div>
+            <img src="image.png" alt="Socially Model">
+        </div>
+    </section>
+
+</body>
+</html>
